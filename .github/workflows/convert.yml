@@ -21,7 +21,7 @@ jobs:
         run: |
           curl -L https://7-zip.org/a/7z2501-linux-x64.tar.xz | tar -xJf -
           sudo cp 7zzs /bin/7z
-          sudo curl -L https://codeberg.org/ostech/craft_to_clonia_textures/releases/download/4aug25/CTCloniaTextures-linux-amd64-04Aug25 -o /bin/c2c
+          sudo curl -L https://codeberg.org/ostech/craft_to_clonia_textures/releases/download/8apr26/CTCloniaTextures-linux-amd64-8apr26 -o /bin/c2c
           sudo chmod +x /bin/c2c
           bash convert.sh
         env:
